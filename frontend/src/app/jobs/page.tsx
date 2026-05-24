@@ -95,7 +95,7 @@ export default function JobsPage() {
   return (
     <div className="flex h-screen overflow-hidden">
       {/* Sidebar */}
-      <aside className="w-96 shrink-0 flex flex-col border-r border-slate-800 bg-slate-950">
+      <aside className="w-96 shrink-0 flex flex-col border-r border-slate-800 bg-slate-950/50 backdrop-blur-sm">
         <div className="p-4 border-b border-slate-800">
           <div className="flex items-center gap-2 mb-3">
             <button
@@ -170,7 +170,7 @@ export default function JobsPage() {
       </aside>
 
       {/* Main — job detail */}
-      <main className="flex-1 overflow-y-auto bg-[#0a0a0f]">
+      <main className="flex-1 overflow-y-auto bg-transparent">
         {!selected ? (
           <div className="flex items-center justify-center h-full text-slate-600">
             <p>Select a job to view details</p>

@@ -35,8 +35,8 @@ export default function LandingPage() {
   }
 
   return (
-    <main className="flex-1 flex flex-col items-center justify-center px-4 py-20 bg-[radial-gradient(ellipse_at_top,_var(--tw-gradient-stops))] from-slate-900 via-[#0f172a] to-slate-950">
-      <div className="text-center mb-12 max-w-2xl">
+    <main className="flex-1 flex flex-col items-center justify-center px-4 py-20 bg-transparent">
+      <div className="text-center mb-12 max-w-2xl relative z-10">
         <div className="inline-flex items-center gap-2 bg-indigo-500/10 border border-indigo-500/30 rounded-full px-4 py-1.5 text-indigo-400 text-sm mb-6 shadow-[0_0_15px_rgba(99,102,241,0.2)]">
           <span className="w-2 h-2 bg-indigo-400 rounded-full animate-pulse inline-block shadow-[0_0_8px_rgba(99,102,241,0.8)]" />
           AI-Powered Job Search Agent
